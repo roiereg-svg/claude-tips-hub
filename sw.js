@@ -1,6 +1,6 @@
 /* service worker: שומר את קבצי האפליקציה כדי שתיפתח גם בלי אינטרנט.
    כשמשנים קבצים, מעלים את מספר הגרסה כאן. */
-const VERSION = "v65";
+const VERSION = "v66";
 const CACHE = "claude-tips-hub-" + VERSION;
 const SHELL = [
   "./",
